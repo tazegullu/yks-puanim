@@ -1,9 +1,9 @@
-# YKS Puanım Gizlilik Politikası
+# YKS Asistan Gizlilik Politikası
 
-Bu repo, YKS Puanım mobil uygulamasının gizlilik politikası sayfasını barındırır.
+Bu repo, YKS Asistan mobil uygulamasının gizlilik politikası sayfasını barındırır.
 
 - Yayınlanan GitHub Pages dosyası: `index.html`
 - Düzenlenebilir kaynak metin: `privacy-policy.md`
-- Yayın URL'si: https://tazegullu.github.io/yks-puanim/
+- Yayın URL'si: https://tazegullu.com/yks-puanim/
 
 Politika metni değiştiğinde önce `privacy-policy.md` güncellenmeli, ardından aynı içerik `index.html` sayfasına yansıtılmalıdır.

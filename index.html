@@ -3,85 +3,211 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>YKS Puan ve Tercih Asistanı Gizlilik Politikası</title>
-  <meta name="description" content="YKS Puan ve Tercih Asistanı uygulaması gizlilik politikası." />
+  <title>YKS Asistan Gizlilik Politikası</title>
+  <meta name="description" content="YKS Asistan mobil uygulamasının gizlilik politikası ve veri kullanımı açıklaması." />
+  <link rel="canonical" href="https://tazegullu.com/yks-puanim/" />
   <style>
-    :root { --bg:#f8fafc; --card:#ffffff; --text:#0f172a; --muted:#475569; --border:#e2e8f0; --primary:#0284c7; }
-    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
-    main { max-width:860px; margin:0 auto; padding:32px 18px 56px; }
-    article { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:30px; box-shadow:0 12px 30px rgba(15,23,42,.06); }
-    h1 { margin:0 0 8px; font-size:32px; line-height:1.2; }
-    h2 { margin-top:30px; font-size:21px; line-height:1.3; }
-    p,li { color:var(--muted); font-size:16px; }
-    ul { padding-left:22px; }
-    a { color:var(--primary); font-weight:700; }
-    .date { margin:0 0 24px; color:#64748b; font-weight:600; }
-    .notice { background:#eff6ff; border:1px solid #bfdbfe; color:#1e3a8a; border-radius:14px; padding:14px 16px; font-weight:700; }
-    .notice strong { color:#1e3a8a; }
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --soft: #64748b;
+      --border: #e2e8f0;
+      --primary: #0284c7;
+      --primary-dark: #075985;
+      --notice-bg: #eff6ff;
+      --notice-border: #bfdbfe;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: radial-gradient(circle at top left, #e0f2fe 0, transparent 34rem), var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 32px 18px 56px;
+    }
+
+    article {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: clamp(22px, 4vw, 34px);
+      box-shadow: 0 16px 38px rgba(15, 23, 42, 0.08);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 5vw, 38px);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      margin: 30px 0 10px;
+      font-size: 21px;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+    }
+
+    p, li {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    ul {
+      padding-left: 22px;
+      margin-top: 8px;
+    }
+
+    a {
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    .date {
+      margin: 0 0 24px;
+      color: var(--soft);
+      font-weight: 700;
+    }
+
+    .notice {
+      background: var(--notice-bg);
+      border: 1px solid var(--notice-border);
+      color: #1e3a8a;
+      border-radius: 16px;
+      padding: 15px 17px;
+      font-weight: 750;
+    }
+
+    .notice strong {
+      color: #1e3a8a;
+    }
+
+    .footer {
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--soft);
+      font-size: 14px;
+    }
   </style>
 </head>
 <body>
   <main>
     <article>
-      <h1>YKS Puan ve Tercih Asistanı Gizlilik Politikası</h1>
-      <p class="date">Son güncelleme: 24 Haziran 2026</p>
+      <h1>YKS Asistan Gizlilik Politikası</h1>
+      <p class="date">Son güncelleme: 23 Temmuz 2026</p>
 
-      <p>Bu Gizlilik Politikası, “YKS Puan ve Tercih Asistanı” mobil uygulamasının kullanıcı verileriyle ilgili yaklaşımını açıklar. Uygulama; TYT, AYT ve YDT netlerine göre tahmini YKS puanı ve sıralama aralığı hesaplamak, OBP ve kırık OBP etkisini göstermek, geçmiş yıl program verileri üzerinden tercih hazırlığı yapmak ve resmi kaynaklara hızlı erişim sağlamak amacıyla geliştirilmiştir.</p>
+      <p>Bu Gizlilik Politikası, <strong>YKS Asistan</strong> mobil uygulamasında verilerin nasıl işlendiğini açıklar. Uygulama mağaza, alan adı veya eski dokümanlarda “YKS Puanım” adıyla da anılabilir.</p>
 
-      <p>Uygulamanın cihaz üzerindeki görünen adı “YKS Asistanım” olabilir.</p>
+      <p>YKS Asistan; TYT, AYT ve YDT netlerine göre tahmini puan/sıralama hesaplamak, OBP ve kırık OBP etkisini göstermek, geçmiş yıl program verileriyle tercih listesi hazırlamak, üniversite programlarını karşılaştırmak ve resmî kaynaklara hızlı erişim sağlamak için geliştirilmiştir.</p>
 
-      <p class="notice"><strong>YKS Puan ve Tercih Asistanı resmi bir ÖSYM, YÖK veya devlet kurumu uygulaması değildir.</strong> Uygulamada gösterilen puan, sıralama, risk ve program karşılaştırmaları tahminidir ve yalnızca bilgilendirme / tercih hazırlığı amacı taşır. Nihai kararlar için güncel ÖSYM kılavuzu, ÖSYM Sonuç Sistemi, ÖSYM AİS ve YÖK Atlas gibi resmi kaynaklar esas alınmalıdır.</p>
+      <p class="notice"><strong>YKS Asistan; ÖSYM, YÖK veya başka bir kamu kurumunun resmî uygulaması değildir.</strong> Uygulamada gösterilen puan, sıralama, risk etiketi, program karşılaştırması ve tercih hazırlığı bilgileri tahmin ve bilgilendirme amaçlıdır. Nihai sınav ve tercih işlemlerinde güncel ÖSYM kılavuzları, ÖSYM Sonuç Sistemi, ÖSYM Aday İşlemleri Sistemi ve YÖK Atlas gibi resmî kaynaklar esas alınmalıdır.</p>
 
-      <h2>1. Toplanan kişisel veriler</h2>
-      <p>YKS Puan ve Tercih Asistanı kullanıcıdan ad, soyad, e-posta, telefon numarası, konum, kimlik bilgisi, hesap bilgisi veya benzeri kişisel veriler talep etmez. Uygulamada kullanıcı hesabı, üyelik veya giriş sistemi bulunmaz.</p>
+      <h2>1. Hesap, üyelik ve kimlik bilgisi</h2>
+      <p>YKS Asistan’da kullanıcı hesabı, üyelik, giriş sistemi veya şifreli oturum yoktur. Uygulama sizden ad, soyad, T.C. kimlik numarası, e-posta adresi, telefon numarası, okul bilgisi, konum, fotoğraf, rehber, kamera, mikrofon veya ÖSYM/AİS şifresi istemez.</p>
+      <p>Uygulama hiçbir ekranda ÖSYM hesabınıza giriş yapmanızı istemez. Resmî sonuçlarınızı kullanmak isterseniz puan ve başarı sıranızı manuel olarak siz girersiniz.</p>
 
-      <h2>2. Uygulamaya girilen sınav bilgileri</h2>
-      <p>Kullanıcı, puan hesaplaması yapabilmek için doğru, yanlış, boş, net, diploma notu ve kırık OBP durumu gibi sınav bilgilerini uygulama ekranına girebilir. Bu bilgiler yalnızca cihaz üzerinde hesaplama yapmak için kullanılır.</p>
+      <h2>2. Cihazda saklanan bilgiler</h2>
+      <p>Uygulamanın normal kullanımı sırasında aşağıdaki bilgiler cihazınızdaki uygulama depolama alanında saklanabilir:</p>
       <ul>
-        <li>Bu bilgiler harici bir sunucuya gönderilmez.</li>
-        <li>Bu bilgiler üçüncü kişilerle paylaşılmaz.</li>
-        <li>Bu bilgiler reklam, analiz, kullanıcı takibi veya profil oluşturma amacıyla kullanılmaz.</li>
-        <li>Bu bilgiler kullanıcıyı kimliği belirli veya belirlenebilir bir kişi haline getirecek şekilde işlenmez.</li>
+        <li>TYT, AYT ve YDT doğru/yanlış/net girişleri,</li>
+        <li>diploma notu ve kırık OBP seçimi,</li>
+        <li>uygulamanın hesapladığı tahmini puan ve sıralama sonuçlarına ait durum,</li>
+        <li>manuel girdiğiniz ÖSYM puanı ve başarı sırası bilgileri,</li>
+        <li>program arama sonucu kaynağı seçimi,</li>
+        <li>tercih listesine eklediğiniz programlar,</li>
+        <li>seçili sonuç yılı,</li>
+        <li>anonim katkı gönderimi için kullanılan rastgele oluşturulmuş anonim kullanıcı kimliği,</li>
+        <li>anonim katkı gönderim durumu/parmak izi bilgileri,</li>
+        <li>geri bildirim penceresinin ne zaman gösterildiğine dair durum bilgisi.</li>
       </ul>
+      <p>Bu bilgiler uygulamayı tekrar açtığınızda kaldığınız yerden devam edebilmeniz için cihazda tutulur. Cihazınızın işletim sistemi, uygulama verilerini kendi yedekleme hizmetlerine dahil edebilir. Bu tür yedeklemeler Apple veya Google hesabınızın ve cihaz ayarlarınızın kapsamındadır.</p>
 
-      <h2>3. Tercih listesi ve program verileri</h2>
-      <p>Uygulama, kullanıcının ilgilendiği üniversite programlarını tercih hazırlığı amacıyla listelemesine olanak sağlayabilir. Bu tercih listesi kullanıcı hesabına bağlanmaz ve harici bir sunucuya gönderilmez.</p>
-      <p>Program arama, risk lensi, taban puan, başarı sırası, kontenjan ve benzeri bilgiler geçmiş yıl kaynaklarına göre tercih hazırlığı amacıyla sunulur. 2026-YKS sonuçları ve 2026 tercih kılavuzu bu veri setine dahil değildir. Nihai tercih öncesinde güncel resmi kılavuz ve YÖK Atlas kontrol edilmelidir.</p>
+      <h2>3. Gönüllü anonim ÖSYM sonucu katkısı</h2>
+      <p>Uygulama, puan hesaplama algoritmasını ileride daha iyi analiz edebilmek için isteğe bağlı bir anonim katkı mekanizması içerir.</p>
+      <p>Bu gönderim otomatik değildir. Yalnızca uygulamadaki açıklamayı okuyup onay kutusunu işaretler ve <strong>“Anonim katkıyı gönder”</strong> butonuna basarsanız yapılır.</p>
+      <p>Bu durumda Google Firebase Firestore’a şu bilgiler gönderilebilir:</p>
+      <ul>
+        <li>girdiğiniz netler,</li>
+        <li>diploma notu ve kırık OBP durumu,</li>
+        <li>uygulamanın hesapladığı puan ve sıralama,</li>
+        <li>manuel girdiğiniz ÖSYM puanı ve başarı sırası,</li>
+        <li>ilgili puan türü,</li>
+        <li>hesaplama model yılı ve kaynak kalite bilgisi,</li>
+        <li>uygulama tarafından üretilen anonim kullanıcı kimliği,</li>
+        <li>aynı verinin tekrar gönderilmesini azaltmak için teknik parmak izi,</li>
+        <li>istemci tarafında hesaplanan veri kalite işaretleri,</li>
+        <li>gönderim zamanı.</li>
+      </ul>
+      <p>Bu katkı; ad, soyad, e-posta, telefon, T.C. kimlik numarası, okul bilgisi, konum veya ÖSYM giriş bilgisi içermez. Yine de sınav puanı ve başarı sırası kişisel durumunuzu yansıtabileceği için bu paylaşım tamamen isteğe bağlıdır.</p>
+      <p>Bir cihazdan aynı anonim kullanıcı kimliğiyle yeni puan türleri gönderildiğinde mevcut anonim kayıt güncellenebilir. Bu yapı, aynı cihazdan tekrar tekrar ayrı kayıt oluşturulmasını azaltmak için kullanılır.</p>
 
-      <h2>4. Veri paylaşımı</h2>
-      <p>YKS Puan ve Tercih Asistanı kullanıcı verilerini üçüncü taraflarla paylaşmaz, satmaz veya kiralamaz. Uygulama; reklam, analiz, kullanıcı takibi, davranışsal izleme veya profil oluşturma amacıyla veri işlemez.</p>
+      <h2>4. Geri bildirim mekanizması</h2>
+      <p>Uygulama, tercih listesi hazırlama gibi bazı noktalarda sizden kısa geri bildirim isteyebilir.</p>
+      <p>Geri bildirim verdiğinizde Google Firebase Firestore’a şu bilgiler gönderilebilir:</p>
+      <ul>
+        <li>olumlu veya olumsuz geri bildirim seçiminiz,</li>
+        <li>olumsuz geri bildirimde yazdığınız mesaj,</li>
+        <li>geri bildirimin uygulamanın hangi noktasında istendiğini gösteren teknik tetikleyici,</li>
+        <li>tercih listenizdeki program sayısı,</li>
+        <li>uygulama tarafından üretilen anonim kullanıcı kimliği,</li>
+        <li>gönderim zamanı.</li>
+      </ul>
+      <p>Geri bildirim mesajı yazarken ad, soyad, telefon, e-posta, T.C. kimlik numarası veya başka bir kişisel bilgi paylaşmamanızı öneririz. Mesaja kendi isteğinizle kişisel bilgi yazarsanız bu bilgi bize ulaşabilir ve yalnızca geri bildirimi değerlendirmek için kullanılır.</p>
+      <p>Olumlu geri bildirim verdiğinizde uygulama App Store veya Google Play değerlendirme ekranını açabilir. Mağaza değerlendirme sürecinde işlenen veriler Apple veya Google’ın kendi gizlilik politikalarına tabidir.</p>
 
-      <h2>5. Reklam ve analiz araçları</h2>
-      <p>Bu sürümde uygulamada reklam SDK’sı, analiz SDK’sı, kullanıcı takip sistemi, çerez benzeri izleme teknolojisi veya uzaktan veri toplama mekanizması bulunmaz.</p>
-      <p>İleride reklam, analiz veya benzeri üçüncü taraf hizmetler eklenirse bu Gizlilik Politikası güncellenecek ve gerekli mağaza bildirimleri yapılacaktır.</p>
+      <h2>5. Reklam, analiz ve takip</h2>
+      <p>YKS Asistan reklam göstermez. Uygulamada davranışsal reklam, kullanıcı profilleme, üçüncü taraf reklam takibi veya Firebase Analytics gibi genel kullanım analitiği amaçlı takip mekanizması kullanılmaz.</p>
+      <p>Firebase yalnızca yukarıda açıklanan gönüllü anonim katkı ve geri bildirim kayıtları için kullanılır.</p>
 
-      <h2>6. Resmi bağlantılar ve dış siteler</h2>
-      <p>Uygulama, kullanıcıyı ÖSYM, ÖSYM AİS, ÖSYM Sonuç Sistemi ve YÖK Atlas gibi resmi web sitelerine yönlendiren bağlantılar içerebilir. Bu bağlantılar uygulama dışındaki web sitelerini açar.</p>
-      <p>Uygulama geliştiricisi, bu dış sitelerin içeriklerinden, gizlilik uygulamalarından veya veri işleme süreçlerinden sorumlu değildir. Resmi sitelerde yapılan işlemler ilgili kurumların kendi gizlilik politikalarına ve kullanım koşullarına tabidir.</p>
+      <h2>6. Program verileri ve resmî kaynaklar</h2>
+      <p>Uygulamadaki program, kontenjan, taban puan, kapanış sırası ve benzeri bilgiler geçmiş yıl kaynaklarına dayalı tercih hazırlığı amacıyla sunulur. Bu bilgiler kesin yerleşme sonucu veya tercih önerisi değildir.</p>
+      <p>Uygulama, ÖSYM, ÖSYM AİS, ÖSYM Sonuç Sistemi, YÖK Atlas ve üniversite web siteleri gibi dış bağlantılar içerebilir. Bu bağlantıları açtığınızda ilgili web sitesine geçersiniz. Bu sitelerin içerikleri, çerezleri ve veri işleme süreçleri kendi gizlilik politikalarına tabidir.</p>
 
-      <h2>7. İzinler</h2>
-      <p>YKS Puan ve Tercih Asistanı; konum, kamera, mikrofon, rehber, SMS, fotoğraf, dosya erişimi veya benzeri hassas cihaz izinlerini talep etmez.</p>
+      <h2>7. Üçüncü taraf hizmetler</h2>
+      <p>Uygulamada kullanılan başlıca üçüncü taraf hizmetler şunlardır:</p>
+      <ul>
+        <li><strong>Google Firebase / Firestore:</strong> Gönüllü anonim katkı ve geri bildirim kayıtlarını saklamak için.</li>
+        <li><strong>Apple App Store ve Google Play:</strong> Uygulama dağıtımı, mağaza değerlendirmesi ve platform hizmetleri için.</li>
+        <li><strong>Resmî ve harici web siteleri:</strong> Kullanıcı tarafından açılan dış bağlantılar için.</li>
+      </ul>
+      <p>YKS Asistan kişisel verilerinizi satmaz, kiralamaz veya reklam amacıyla paylaşmaz.</p>
 
-      <h2>8. Çocuklar ve genç kullanıcılar</h2>
-      <p>Uygulama YKS adaylarına yardımcı olmak amacıyla hazırlanmıştır. Uygulama kullanıcı hesabı oluşturmadığı ve kişisel veri toplamadığı için çocuklardan veya genç kullanıcılardan bilerek kişisel veri toplamaz.</p>
+      <h2>8. İzinler</h2>
+      <p>YKS Asistan konum, kamera, mikrofon, rehber, SMS, fotoğraf veya dosya erişimi gibi hassas cihaz izinlerini talep etmez.</p>
 
-      <h2>9. Destek için iletişim</h2>
-      <p>Kullanıcı destek, soru veya geri bildirim amacıyla geliştiriciye e-posta gönderirse, gönderilen e-posta adresi ve mesaj içeriği yalnızca ilgili talebi yanıtlamak amacıyla kullanılabilir.</p>
-      <p>Bu bilgiler üçüncü kişilerle paylaşılmaz; ancak yasal bir zorunluluk bulunması halinde yetkili makamlarla paylaşılması gerekebilir.</p>
+      <h2>9. Çocuklar ve genç kullanıcılar</h2>
+      <p>Uygulama YKS adaylarına yardımcı olmak için hazırlanmıştır. Kullanıcı hesabı oluşturulmadığı ve doğrudan kimlik bilgisi istenmediği için çocuklardan veya genç kullanıcılardan bilerek kimlik bilgisi toplanmaz.</p>
 
       <h2>10. Verilerin silinmesi</h2>
-      <p>Uygulama kişisel veri veya kullanıcı hesabı saklamadığı için uygulama içinde silinmesi gereken bir hesap verisi bulunmaz.</p>
-      <p>Destek amacıyla e-posta üzerinden paylaşılan bilgilerin silinmesini istemek için geliştiriciyle iletişime geçebilirsiniz.</p>
+      <p>Cihazda saklanan sınav girişleri, manuel ÖSYM sonuçları ve tercih listesi gibi bilgiler uygulama içindeki temizleme/silme seçenekleriyle veya uygulama cihazdan kaldırılarak temizlenebilir.</p>
+      <p>Firebase’e gönderilen anonim katkı ve geri bildirim kayıtları hesapla ilişkilendirilmediği için bireysel bir kullanıcı hesabı üzerinden otomatik silme mekanizması bulunmaz. Silme veya gizlilik talebiniz olursa aşağıdaki iletişim adresinden bize ulaşabilirsiniz. Talebinizi değerlendirebilmemiz için mümkün olduğunca hangi veri türünü, yaklaşık gönderim zamanını ve varsa geri bildirim içeriğini belirtmeniz gerekebilir.</p>
 
       <h2>11. Güvenlik</h2>
-      <p>Uygulama, kullanıcı tarafından girilen sınav ve tercih hazırlığı bilgilerini cihaz üzerinde işler ve bu bilgileri harici sunuculara aktarmamayı hedefler. Buna rağmen hiçbir dijital ortam için mutlak güvenlik garantisi verilemez.</p>
+      <p>Uygulama, veri toplamayı minimumda tutacak şekilde tasarlanmıştır. Gönüllü gönderimler Google Firebase altyapısı üzerinden iletilir ve saklanır. Buna rağmen hiçbir dijital iletim veya depolama yöntemi için mutlak güvenlik garantisi verilemez.</p>
 
-      <h2>12. Gizlilik Politikasındaki değişiklikler</h2>
-      <p>Bu Gizlilik Politikası zaman zaman güncellenebilir. Değişiklik yapılması halinde güncel metin bu sayfada yayımlanır ve “Son güncelleme” tarihi yenilenir.</p>
+      <h2>12. Politika değişiklikleri</h2>
+      <p>Uygulamanın veri kullanımı değişirse bu Gizlilik Politikası güncellenir ve “Son güncelleme” tarihi yenilenir. Güncel metin bu sayfada yayımlanır.</p>
 
       <h2>13. İletişim</h2>
-      <p>Gizlilik Politikası ile ilgili soru ve talepleriniz için geliştiriciyle aşağıdaki e-posta adresinden iletişime geçebilirsiniz:</p>
+      <p>Gizlilik Politikası ile ilgili soru, talep veya geri bildirimleriniz için geliştiriciyle aşağıdaki e-posta adresinden iletişime geçebilirsiniz:</p>
       <p><a href="mailto:ariftazegullu.developer@gmail.com">ariftazegullu.developer@gmail.com</a></p>
+
+      <p class="footer">Yayın URL’si: <a href="https://tazegullu.com/yks-puanim/">https://tazegullu.com/yks-puanim/</a></p>
     </article>
   </main>
 </body>
