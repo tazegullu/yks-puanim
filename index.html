@@ -1,214 +1,482 @@
 <!doctype html>
 <html lang="tr">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>YKS Asistan Gizlilik Politikası</title>
-  <meta name="description" content="YKS Asistan mobil uygulamasının gizlilik politikası ve veri kullanımı açıklaması." />
-  <link rel="canonical" href="https://tazegullu.com/yks-puanim/" />
-  <style>
-    :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --soft: #64748b;
-      --border: #e2e8f0;
-      --primary: #0284c7;
-      --primary-dark: #075985;
-      --notice-bg: #eff6ff;
-      --notice-border: #bfdbfe;
-    }
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="description" content="YKS Asistan gizlilik politikası ve veri kullanımı açıklaması.">
+    <link rel="canonical" href="https://tazegullu.com/yks-puanim/">
+    <title>Gizlilik Politikası | YKS Asistan</title>
+    <style>
+:root {
+  color-scheme: light;
+  --background: #f5f7fb;
+  --surface: #ffffff;
+  --surface-soft: #eff6ff;
+  --text: #172033;
+  --muted: #5d6679;
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --border: #dce2ee;
+  --warning-background: #fff8e6;
+  --warning-border: #f2cc70;
+  --warning-text: #684b05;
+  --radius: 18px;
+  --shadow: 0 16px 40px rgba(26, 35, 58, 0.08);
+}
 
-    * { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-      background: radial-gradient(circle at top left, #e0f2fe 0, transparent 34rem), var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
+html {
+  scroll-behavior: smooth;
+}
 
-    main {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 32px 18px 56px;
-    }
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
 
-    article {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: clamp(22px, 4vw, 34px);
-      box-shadow: 0 16px 38px rgba(15, 23, 42, 0.08);
-    }
+a {
+  color: var(--primary-dark);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
 
-    h1 {
-      margin: 0 0 8px;
-      font-size: clamp(28px, 5vw, 38px);
-      line-height: 1.15;
-      letter-spacing: -0.03em;
-    }
+a:hover {
+  text-decoration-thickness: 2px;
+}
 
-    h2 {
-      margin: 30px 0 10px;
-      font-size: 21px;
-      line-height: 1.3;
-      letter-spacing: -0.01em;
-    }
+a:focus-visible,
+button:focus-visible {
+  border-radius: 6px;
+  outline: 3px solid rgba(37, 99, 235, 0.35);
+  outline-offset: 3px;
+}
 
-    p, li {
-      color: var(--muted);
-      font-size: 16px;
-    }
+.skip-link {
+  position: absolute;
+  top: -80px;
+  left: 16px;
+  z-index: 10;
+  border-radius: 10px;
+  background: var(--text);
+  color: #ffffff;
+  padding: 10px 14px;
+}
 
-    ul {
-      padding-left: 22px;
-      margin-top: 8px;
-    }
+.skip-link:focus {
+  top: 12px;
+}
 
-    a {
-      color: var(--primary);
-      font-weight: 800;
-    }
+.site-header,
+.site-footer,
+.page-shell {
+  width: min(100% - 32px, 920px);
+  margin-inline: auto;
+}
 
-    strong {
-      color: var(--text);
-    }
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-block: 22px;
+}
 
-    .date {
-      margin: 0 0 24px;
-      color: var(--soft);
-      font-weight: 700;
-    }
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  font-weight: 800;
+  text-decoration: none;
+}
 
-    .notice {
-      background: var(--notice-bg);
-      border: 1px solid var(--notice-border);
-      color: #1e3a8a;
-      border-radius: 16px;
-      padding: 15px 17px;
-      font-weight: 750;
-    }
+.brand-mark {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--primary);
+  color: #ffffff;
+  font-size: 14px;
+  letter-spacing: -0.03em;
+}
 
-    .notice strong {
-      color: #1e3a8a;
-    }
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
 
-    .footer {
-      margin-top: 30px;
-      padding-top: 18px;
-      border-top: 1px solid var(--border);
-      color: var(--soft);
-      font-size: 14px;
-    }
-  </style>
-</head>
-<body>
-  <main>
-    <article>
-      <h1>YKS Asistan Gizlilik Politikası</h1>
-      <p class="date">Son güncelleme: 23 Temmuz 2026</p>
+.site-nav a {
+  color: var(--muted);
+  font-size: 0.94rem;
+  font-weight: 650;
+  text-decoration: none;
+}
 
-      <p>Bu Gizlilik Politikası, <strong>YKS Asistan</strong> mobil uygulamasında verilerin nasıl işlendiğini açıklar. Uygulama mağaza, alan adı veya eski dokümanlarda “YKS Puanım” adıyla da anılabilir.</p>
+.site-nav a[aria-current="page"],
+.site-nav a:hover {
+  color: var(--primary-dark);
+}
 
-      <p>YKS Asistan; TYT, AYT ve YDT netlerine göre tahmini puan/sıralama hesaplamak, OBP ve kırık OBP etkisini göstermek, geçmiş yıl program verileriyle tercih listesi hazırlamak, üniversite programlarını karşılaştırmak ve resmî kaynaklara hızlı erişim sağlamak için geliştirilmiştir.</p>
+.page-shell {
+  padding-block: 34px 64px;
+}
 
-      <p class="notice"><strong>YKS Asistan; ÖSYM, YÖK veya başka bir kamu kurumunun resmî uygulaması değildir.</strong> Uygulamada gösterilen puan, sıralama, risk etiketi, program karşılaştırması ve tercih hazırlığı bilgileri tahmin ve bilgilendirme amaçlıdır. Nihai sınav ve tercih işlemlerinde güncel ÖSYM kılavuzları, ÖSYM Sonuç Sistemi, ÖSYM Aday İşlemleri Sistemi ve YÖK Atlas gibi resmî kaynaklar esas alınmalıdır.</p>
+.hero {
+  padding: clamp(28px, 6vw, 56px);
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) + 6px);
+  background: linear-gradient(145deg, #ffffff 0%, #eff6ff 100%);
+  box-shadow: var(--shadow);
+}
 
-      <h2>1. Hesap, üyelik ve kimlik bilgisi</h2>
-      <p>YKS Asistan’da kullanıcı hesabı, üyelik, giriş sistemi veya şifreli oturum yoktur. Uygulama sizden ad, soyad, T.C. kimlik numarası, e-posta adresi, telefon numarası, okul bilgisi, konum, fotoğraf, rehber, kamera, mikrofon veya ÖSYM/AİS şifresi istemez.</p>
-      <p>Uygulama hiçbir ekranda ÖSYM hesabınıza giriş yapmanızı istemez. Resmî sonuçlarınızı kullanmak isterseniz puan ve başarı sıranızı manuel olarak siz girersiniz.</p>
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--primary-dark);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
 
-      <h2>2. Cihazda saklanan bilgiler</h2>
-      <p>Uygulamanın normal kullanımı sırasında aşağıdaki bilgiler cihazınızdaki uygulama depolama alanında saklanabilir:</p>
-      <ul>
-        <li>TYT, AYT ve YDT doğru/yanlış/net girişleri,</li>
-        <li>diploma notu ve kırık OBP seçimi,</li>
-        <li>uygulamanın hesapladığı tahmini puan ve sıralama sonuçlarına ait durum,</li>
-        <li>manuel girdiğiniz ÖSYM puanı ve başarı sırası bilgileri,</li>
-        <li>program arama sonucu kaynağı seçimi,</li>
-        <li>tercih listesine eklediğiniz programlar,</li>
-        <li>seçili sonuç yılı,</li>
-        <li>anonim katkı gönderimi için kullanılan rastgele oluşturulmuş anonim kullanıcı kimliği,</li>
-        <li>anonim katkı gönderim durumu/parmak izi bilgileri,</li>
-        <li>geri bildirim penceresinin ne zaman gösterildiğine dair durum bilgisi.</li>
-      </ul>
-      <p>Bu bilgiler uygulamayı tekrar açtığınızda kaldığınız yerden devam edebilmeniz için cihazda tutulur. Cihazınızın işletim sistemi, uygulama verilerini kendi yedekleme hizmetlerine dahil edebilir. Bu tür yedeklemeler Apple veya Google hesabınızın ve cihaz ayarlarınızın kapsamındadır.</p>
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  line-height: 1.22;
+}
 
-      <h2>3. Gönüllü anonim ÖSYM sonucu katkısı</h2>
-      <p>Uygulama, puan hesaplama algoritmasını ileride daha iyi analiz edebilmek için isteğe bağlı bir anonim katkı mekanizması içerir.</p>
-      <p>Bu gönderim otomatik değildir. Yalnızca uygulamadaki açıklamayı okuyup onay kutusunu işaretler ve <strong>“Anonim katkıyı gönder”</strong> butonuna basarsanız yapılır.</p>
-      <p>Bu durumda Google Firebase Firestore’a şu bilgiler gönderilebilir:</p>
-      <ul>
-        <li>girdiğiniz netler,</li>
-        <li>diploma notu ve kırık OBP durumu,</li>
-        <li>uygulamanın hesapladığı puan ve sıralama,</li>
-        <li>manuel girdiğiniz ÖSYM puanı ve başarı sırası,</li>
-        <li>ilgili puan türü,</li>
-        <li>hesaplama model yılı ve kaynak kalite bilgisi,</li>
-        <li>uygulama tarafından üretilen anonim kullanıcı kimliği,</li>
-        <li>aynı verinin tekrar gönderilmesini azaltmak için teknik parmak izi,</li>
-        <li>istemci tarafında hesaplanan veri kalite işaretleri,</li>
-        <li>gönderim zamanı.</li>
-      </ul>
-      <p>Bu katkı; ad, soyad, e-posta, telefon, T.C. kimlik numarası, okul bilgisi, konum veya ÖSYM giriş bilgisi içermez. Yine de sınav puanı ve başarı sırası kişisel durumunuzu yansıtabileceği için bu paylaşım tamamen isteğe bağlıdır.</p>
-      <p>Bir cihazdan aynı anonim kullanıcı kimliğiyle yeni puan türleri gönderildiğinde mevcut anonim kayıt güncellenebilir. Bu yapı, aynı cihazdan tekrar tekrar ayrı kayıt oluşturulmasını azaltmak için kullanılır.</p>
+h1 {
+  max-width: 760px;
+  margin-bottom: 18px;
+  font-size: clamp(2rem, 6vw, 3.55rem);
+  letter-spacing: -0.045em;
+}
 
-      <h2>4. Geri bildirim mekanizması</h2>
-      <p>Uygulama, tercih listesi hazırlama gibi bazı noktalarda sizden kısa geri bildirim isteyebilir.</p>
-      <p>Geri bildirim verdiğinizde Google Firebase Firestore’a şu bilgiler gönderilebilir:</p>
-      <ul>
-        <li>olumlu veya olumsuz geri bildirim seçiminiz,</li>
-        <li>olumsuz geri bildirimde yazdığınız mesaj,</li>
-        <li>geri bildirimin uygulamanın hangi noktasında istendiğini gösteren teknik tetikleyici,</li>
-        <li>tercih listenizdeki program sayısı,</li>
-        <li>uygulama tarafından üretilen anonim kullanıcı kimliği,</li>
-        <li>gönderim zamanı.</li>
-      </ul>
-      <p>Geri bildirim mesajı yazarken ad, soyad, telefon, e-posta, T.C. kimlik numarası veya başka bir kişisel bilgi paylaşmamanızı öneririz. Mesaja kendi isteğinizle kişisel bilgi yazarsanız bu bilgi bize ulaşabilir ve yalnızca geri bildirimi değerlendirmek için kullanılır.</p>
-      <p>Olumlu geri bildirim verdiğinizde uygulama App Store veya Google Play değerlendirme ekranını açabilir. Mağaza değerlendirme sürecinde işlenen veriler Apple veya Google’ın kendi gizlilik politikalarına tabidir.</p>
+h2 {
+  margin-bottom: 12px;
+  font-size: clamp(1.3rem, 3.5vw, 1.7rem);
+  letter-spacing: -0.025em;
+}
 
-      <h2>5. Reklam, analiz ve takip</h2>
-      <p>YKS Asistan reklam göstermez. Uygulamada davranışsal reklam, kullanıcı profilleme, üçüncü taraf reklam takibi veya Firebase Analytics gibi genel kullanım analitiği amaçlı takip mekanizması kullanılmaz.</p>
-      <p>Firebase yalnızca yukarıda açıklanan gönüllü anonim katkı ve geri bildirim kayıtları için kullanılır.</p>
+h3 {
+  margin-bottom: 8px;
+  font-size: 1.05rem;
+}
 
-      <h2>6. Program verileri ve resmî kaynaklar</h2>
-      <p>Uygulamadaki program, kontenjan, taban puan, kapanış sırası ve benzeri bilgiler geçmiş yıl kaynaklarına dayalı tercih hazırlığı amacıyla sunulur. Bu bilgiler kesin yerleşme sonucu veya tercih önerisi değildir.</p>
-      <p>Uygulama, ÖSYM, ÖSYM AİS, ÖSYM Sonuç Sistemi, YÖK Atlas ve üniversite web siteleri gibi dış bağlantılar içerebilir. Bu bağlantıları açtığınızda ilgili web sitesine geçersiniz. Bu sitelerin içerikleri, çerezleri ve veri işleme süreçleri kendi gizlilik politikalarına tabidir.</p>
+p,
+ul,
+ol {
+  margin-top: 0;
+}
 
-      <h2>7. Üçüncü taraf hizmetler</h2>
-      <p>Uygulamada kullanılan başlıca üçüncü taraf hizmetler şunlardır:</p>
-      <ul>
-        <li><strong>Google Firebase / Firestore:</strong> Gönüllü anonim katkı ve geri bildirim kayıtlarını saklamak için.</li>
-        <li><strong>Apple App Store ve Google Play:</strong> Uygulama dağıtımı, mağaza değerlendirmesi ve platform hizmetleri için.</li>
-        <li><strong>Resmî ve harici web siteleri:</strong> Kullanıcı tarafından açılan dış bağlantılar için.</li>
-      </ul>
-      <p>YKS Asistan kişisel verilerinizi satmaz, kiralamaz veya reklam amacıyla paylaşmaz.</p>
+.lead {
+  max-width: 700px;
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 2.5vw, 1.2rem);
+}
 
-      <h2>8. İzinler</h2>
-      <p>YKS Asistan konum, kamera, mikrofon, rehber, SMS, fotoğraf veya dosya erişimi gibi hassas cihaz izinlerini talep etmez.</p>
+.meta {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
 
-      <h2>9. Çocuklar ve genç kullanıcılar</h2>
-      <p>Uygulama YKS adaylarına yardımcı olmak için hazırlanmıştır. Kullanıcı hesabı oluşturulmadığı ve doğrudan kimlik bilgisi istenmediği için çocuklardan veya genç kullanıcılardan bilerek kimlik bilgisi toplanmaz.</p>
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 24px;
+}
 
-      <h2>10. Verilerin silinmesi</h2>
-      <p>Cihazda saklanan sınav girişleri, manuel ÖSYM sonuçları ve tercih listesi gibi bilgiler uygulama içindeki temizleme/silme seçenekleriyle veya uygulama cihazdan kaldırılarak temizlenebilir.</p>
-      <p>Firebase’e gönderilen anonim katkı ve geri bildirim kayıtları hesapla ilişkilendirilmediği için bireysel bir kullanıcı hesabı üzerinden otomatik silme mekanizması bulunmaz. Silme veya gizlilik talebiniz olursa aşağıdaki iletişim adresinden bize ulaşabilirsiniz. Talebinizi değerlendirebilmemiz için mümkün olduğunca hangi veri türünü, yaklaşık gönderim zamanını ve varsa geri bildirim içeriğini belirtmeniz gerekebilir.</p>
+.card,
+.content-section {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
 
-      <h2>11. Güvenlik</h2>
-      <p>Uygulama, veri toplamayı minimumda tutacak şekilde tasarlanmıştır. Gönüllü gönderimler Google Firebase altyapısı üzerinden iletilir ve saklanır. Buna rağmen hiçbir dijital iletim veya depolama yöntemi için mutlak güvenlik garantisi verilemez.</p>
+.card {
+  display: flex;
+  min-height: 210px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px;
+}
 
-      <h2>12. Politika değişiklikleri</h2>
-      <p>Uygulamanın veri kullanımı değişirse bu Gizlilik Politikası güncellenir ve “Son güncelleme” tarihi yenilenir. Güncel metin bu sayfada yayımlanır.</p>
+.card p,
+.content-section p,
+.content-section li {
+  color: var(--muted);
+}
 
-      <h2>13. İletişim</h2>
-      <p>Gizlilik Politikası ile ilgili soru, talep veya geri bildirimleriniz için geliştiriciyle aşağıdaki e-posta adresinden iletişime geçebilirsiniz:</p>
-      <p><a href="mailto:ariftazegullu.developer@gmail.com">ariftazegullu.developer@gmail.com</a></p>
+.card .button {
+  margin-top: auto;
+}
 
-      <p class="footer">Yayın URL’si: <a href="https://tazegullu.com/yks-puanim/">https://tazegullu.com/yks-puanim/</a></p>
-    </article>
-  </main>
-</body>
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border-radius: 12px;
+  background: var(--primary);
+  color: #ffffff;
+  padding: 10px 16px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--primary-dark);
+  text-decoration: none;
+}
+
+.content-stack {
+  display: grid;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.section-gap {
+  margin-top: 24px;
+}
+
+.content-section {
+  padding: clamp(22px, 4vw, 32px);
+}
+
+.content-section > :last-child,
+.card > :last-child {
+  margin-bottom: 0;
+}
+
+.content-section ul,
+.content-section ol {
+  padding-left: 1.25rem;
+}
+
+.notice {
+  border-color: var(--warning-border);
+  background: var(--warning-background);
+}
+
+.notice p,
+.notice code {
+  color: var(--warning-text);
+}
+
+code {
+  overflow-wrap: anywhere;
+  font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+  font-size: 0.9em;
+}
+
+.source-list {
+  display: grid;
+  gap: 8px;
+  padding-left: 1.25rem;
+}
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px 24px;
+  border-top: 1px solid var(--border);
+  padding-block: 24px 34px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .page-shell {
+    padding-top: 16px;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Ana içeriğe geç</a>
+
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">YKS</span>
+        <span>YKS Asistan</span>
+      </div>
+    </header>
+
+    <main id="main-content" class="page-shell">
+      <section class="hero">
+        <p class="eyebrow">Gizlilik Politikası</p>
+        <h1>Verilerin cihazında kalır</h1>
+        <p class="lead">YKS Asistan hesap gerektirmez; reklam, kullanıcı takibi veya davranış analizi yapmaz. Uygulamaya girdiğin çalışma verilerini 1.3.0 sürümü cihazında tutar.</p>
+        <p class="meta">Son güncelleme: 25 Aralık 2026</p>
+      </section>
+
+      <div class="content-stack">
+        <section class="content-section">
+          <h2>1. Bu politika neyi kapsar?</h2>
+          <p>Bu politika, YKS Asistan mobil uygulamasının mevcut sürümünde verilerin nasıl işlendiğini açıklar. YKS Asistan; ÖSYM, YÖK veya başka bir kamu kurumunun resmî uygulaması değildir.</p>
+          <p>Uygulamanın 1.3.0 sürümü hiçbir veri göndermez. Geri bildirim yazarsan mesaj, uygulama içinden değil senin e-posta uygulamandan ve kendi e-posta adresinle gider; göndermeden önce ne yazıldığını sen görür ve değiştirebilirsin.</p>
+          <p>Geliştirici: Tazegullu</p>
+        </section>
+
+        <section class="content-section">
+          <h2>2. Uygulamada işlenen bilgiler</h2>
+          <p>Uygulamanın özelliklerini kullanabilmen için aşağıdaki bilgiler cihazındaki uygulama alanında işlenebilir:</p>
+          <ul>
+            <li>TYT, AYT ve YDT doğru-yanlış girişleri,</li>
+            <li>diploma notu ve önceki yıl yerleşme seçimi,</li>
+            <li>seçilen puan türü ve sonuç yılı,</li>
+            <li>tercih listesine eklenen programların kimlikleri,</li>
+            <li>Yanlış Defteri kayıtların: notların, konuların ve tekrar zamanların,</li>
+            <li>Deneme Takibi'ne girdiğin deneme sonuçların,</li>
+            <li>Günlük Seri için tekrar yaptığın günlerin tarih listesi,</li>
+            <li>isteğe bağlı olarak eklediğin soru fotoğrafı.</li>
+          </ul>
+          <p>Bu bilgiler ad, e-posta adresi veya öğrenci numarasıyla ilişkilendirilmez. Uygulama bu tür kimlik bilgilerini girmeni istemez.</p>
+        </section>
+
+        <section class="content-section">
+          <h2>3. Yanlış Defteri, Deneme Takibi ve Günlük Seri</h2>
+          <ul>
+            <li>Yanlış Defteri'ne yazdığın notlar, konular ve tekrar zamanları ile Deneme Takibi'ne girdiğin sonuçlar yalnızca cihazında saklanır. Bunun için hesap, giriş ya da sunucu yoktur; reklam da yoktur.</li>
+            <li>Deneme Takibi ve Günlük Seri internete bağlanmaz (ağ isteği yapmaz).</li>
+            <li>Günlük Seri, tekrar yaptığın günlerin yalnız tarih listesini cihazında tutar; bildirim göndermez.</li>
+            <li>Fotoğraf eklemek isteğe bağlıdır. Yalnızca galeriden kendi seçtiğin fotoğraf kullanılır; kamera ve mikrofon izni istenmez. Seçtiğin fotoğrafın bir kopyası uygulamanın cihazdaki özel alanına alınır; geliştiriciye ya da bir sunucuya gönderilmez. Telefonunun kendi yedeği açıksa ona girebilir.</li>
+            <li>Bir soruyu silince defter kaydı ve fotoğraf kopyası da silinir. Uygulamayı kaldırdığında bu veriler cihazdan kalkar.</li>
+            <li>Cihazının işletim sistemi yedeği (örneğin Android'in Google yedeği) açıksa uygulama verileri bu sistem yedeğine dahil olabilir. Bu yedek, bu uygulamanın kendi sunucusuna gitmez.</li>
+            <li>Uygulama sana ÖSYM sorusu ya da görseli sağlamaz. Defter yalnızca senin yazdığın ya da seçtiğin içeriği tutar.</li>
+          </ul>
+        </section>
+
+        <section class="content-section">
+          <h2>4. 1.3.0'dan önceki sürümlerde gönderilen veriler</h2>
+          <p>1.3.0'dan önceki sürümlerde, yalnızca senin açık eylemine bağlı iki isteğe bağlı gönderim vardı. 1.3.0'da ikisi de kaldırıldı; bu sürüm hiçbir veri göndermez.</p>
+          <p>Bu gönderimler Google Firebase (Cloud Firestore) hizmetine yapılırdı. Firebase Google'ın hizmetidir; bu nedenle verinin yurt dışına aktarılması söz konusu olabilir.</p>
+          <p>Gönderim, onay kutusunu işaretleyip düğmeye basman ya da geri bildirimi kendin göndermen ile açık rızana dayanıyordu.</p>
+          <p>Resmî sonuç kalibrasyonu ile şu alanlar gönderilirdi:</p>
+          <ul>
+            <li>girdiğin ÖSYM puanı ve başarı sırası,</li>
+            <li>uygulamanın hesapladığı puan ve sıralama ve aradaki farklar,</li>
+            <li>net sayıların,</li>
+            <li>diploma notu (girildiyse),</li>
+            <li>geçen yıl bir yere yerleşip yerleşmediğin bilgisi,</li>
+            <li>hesaplama modeli bilgisi,</li>
+            <li>gönderim zamanı,</li>
+            <li>rastgele oluşturulmuş bir kimlik.</li>
+          </ul>
+          <p>Geri bildirim ile şu alanlar gönderilirdi:</p>
+          <ul>
+            <li>yazdığın geri bildirim metni,</li>
+            <li>aynı rastgele kimlik.</li>
+          </ul>
+          <p>Bu rastgele kimlik ad, e-posta adresi veya hesabınla ilişkilendirilmezdi. Ancak puan, sıra ve kalıcı kimlik birlikte olduğu için bu veriyi kimliksiz bir veri olarak göstermiyoruz.</p>
+          <p>Bu veriler Yanlış Defteri, Deneme Takibi ve Günlük Seri verisinden bağımsızdı; bu verilerin hiçbiri hiçbir zaman gönderilmedi.</p>
+          <h3>Silme isteği ve saklama</h3>
+          <p>Bu eski gönderimlerin silinmesini istersen <a href="mailto:ariftazegullu.developer@gmail.com">ariftazegullu.developer@gmail.com</a> adresine yaz. Rastgele kimlik uygulamada gösterilmediği için kaydın sana ait olduğunu doğrulamak zor olabilir; yine de yaz, birlikte yol bulunur. Saklama süresi hakkında kesin bir süre belirlenmemiştir.</p>
+          <h3>KVKK md. 11 kapsamındaki hakların</h3>
+          <p>6698 sayılı Kanun'un (KVKK) 11. maddesine göre şu haklara sahipsin:</p>
+          <ul>
+            <li>verinin işlenip işlenmediğini öğrenme ve bilgi isteme,</li>
+            <li>işlenme amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme,</li>
+            <li>aktarıldığı üçüncü kişileri bilme,</li>
+            <li>eksik ya da yanlış işlenmişse düzeltilmesini isteme,</li>
+            <li>silinmesini ya da yok edilmesini isteme ve bunun aktarılan üçüncü kişilere bildirilmesini isteme,</li>
+            <li>otomatik analizle aleyhine bir sonuç çıkarsa itiraz etme,</li>
+            <li>kanuna aykırı işleme yüzünden zarar görürsen zararın giderilmesini isteme.</li>
+          </ul>
+          <p>Başvuru yolu aynı e-posta adresidir: <a href="mailto:ariftazegullu.developer@gmail.com">ariftazegullu.developer@gmail.com</a>.</p>
+        </section>
+
+        <section class="content-section">
+          <h2>5. Verilerin cihazda tutulması</h2>
+          <p>Girdi ve seçimlerin cihazındaki uygulama depolama alanına kaydedilir. 1.3.0 sürümünde bunlar YKS Asistan geliştiricisine ait bir sunucuya gönderilmez.</p>
+          <p>Cihazının işletim sistemi uygulama verilerini kendi yedekleme hizmetine dahil edebilir. Böyle bir yedekleme Apple veya Google hesabının ve cihaz ayarlarının kapsamındadır; ilgili platformun gizlilik koşulları geçerlidir.</p>
+        </section>
+
+        <section class="content-section">
+          <h2>6. Toplanmayan ve paylaşılmayan veriler</h2>
+          <p>Uygulamanın mevcut sürümünde:</p>
+          <ul>
+            <li>üyelik veya kullanıcı hesabı bulunmaz,</li>
+            <li>reklam ya da üçüncü taraf analiz SDK’sı bulunmaz,</li>
+            <li>konum, kişiler, kamera veya mikrofon izni istenmez,</li>
+            <li>kullanıcılar cihazlar arasında takip edilmez,</li>
+            <li>kişisel veriler satılmaz veya reklam amacıyla paylaşılmaz.</li>
+          </ul>
+        </section>
+
+        <section class="content-section">
+          <h2>7. Verileri silme</h2>
+          <p>Net ve diploma bilgilerini uygulamadaki sıfırlama seçeneğiyle temizleyebilir, kayıtlı programları tercih listesinden çıkarabilirsin. Cihazındaki tüm yerel uygulama verilerini kaldırmak için uygulamayı silebilir veya işletim sisteminin sunduğu uygulama verilerini temizleme seçeneğini kullanabilirsin. Eski sürümlerle gönderilmiş veri için 4. bölüme bak. Yanlış Defteri'nden bir soruyu silmek, bir deneme kaydını silmek ve uygulamayı kaldırmak ilgili verileri cihazından kaldırır.</p>
+        </section>
+
+        <section class="content-section">
+          <h2>8. Dış bağlantılar ve resmî kaynaklar</h2>
+          <p>YKS Asistan, doğrulama yapabilmen için ÖSYM, AİS, ÖSYM Sonuç Sistemi ve YÖK Atlas gibi dış web sitelerine bağlantı verir. Bağlantıyı açtıktan sonraki veri işleme, ziyaret ettiğin sitenin kendi gizlilik politikasına tabidir.</p>
+          <ul class="source-list">
+            <li><a href="https://www.osym.gov.tr/">ÖSYM</a></li>
+            <li><a href="https://ais.osym.gov.tr/">ÖSYM Aday İşlemleri Sistemi</a></li>
+            <li><a href="https://sonuc.osym.gov.tr/">ÖSYM Sonuç Sistemi</a></li>
+            <li><a href="https://yokatlas.yok.gov.tr/">YÖK Atlas</a></li>
+          </ul>
+        </section>
+
+        <section class="content-section">
+          <h2>9. Bu web sayfası</h2>
+          <p>Bu destek sitesi statik dosyalardan oluşur; siteye YKS Asistan tarafından eklenmiş çerez, reklam veya analiz kodu bulunmaz. Barındırma sağlayıcısı, sayfayı sunmak ve güvenliği sağlamak için IP adresi ve tarayıcı bilgisi gibi teknik istek kayıtlarını kendi koşulları kapsamında işleyebilir.</p>
+        </section>
+
+        <section class="content-section">
+          <h2>10. Değişiklikler ve iletişim</h2>
+          <p>Uygulamanın veri kullanımı değişirse bu politika yeni kullanım başlamadan önce güncellenir ve sayfadaki tarih yenilenir. Gizlilikle ilgili bir soru için <a href="mailto:ariftazegullu.developer@gmail.com">ariftazegullu.developer@gmail.com</a> adresine yazabilirsin.</p>
+        </section>
+
+        <section class="content-section notice">
+          <h2>Sonuçlar hakkında önemli not</h2>
+          <p>Puan, sıralama aralığı, risk ve program karşılaştırmaları yalnızca bilgilendirme ve hazırlık amaçlıdır. Kesin sınav sonucu veya yerleşme garantisi değildir. Nihai işlemlerde güncel ÖSYM kılavuzu ve YÖK Atlas esas alınmalıdır.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 YKS Asistan</p>
+    </footer>
+  </body>
 </html>
